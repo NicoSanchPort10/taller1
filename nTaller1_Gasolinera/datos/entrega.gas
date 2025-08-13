@@ -1,0 +1,13 @@
+tipo:diesel:10000:100.0
+tipo:extra:20800:100.0
+tipo:corriente:14000:100.0
+tipo:gas:8000:100.0
+surtidor:jose:diesel:0.0:extra:0.0:corriente:0.0:gas:0.0
+surtidor:luis:diesel:0.0:extra:0.0:corriente:0.0:gas:0.0
+surtidor:juan:diesel:0.0:extra:0.0:corriente:0.0:gas:0.0
+surtidor:luis:diesel:0.0:extra:0.0:corriente:0.0:gas:0.0
+empleado:luis:0
+empleado:pedro:0
+empleado:jose:0
+empleado:juan:0
+empleado:yolanda:0
